@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PDFKu membantu menggabungkan, memisahkan, mengompres, dan mengubah dokumen PDF dengan mudah.">
+  <meta name="theme-color" content="#e5322d">
+  <title>PDFKu — Semua alat PDF dalam satu tempat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="/" aria-label="PDFKu beranda"><span class="brand-mark">PDF</span><span>PDF<span class="brand-red">Ku</span></span></a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#tools">Semua alat PDF</a>
+      <a href="#how">Cara menggunakan</a>
+    </nav>
+    <a class="nav-cta" href="#tools">Mulai sekarang <span>→</span></a>
+  </div>
+</header>
+<main>
+  <section class="hero container">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="eyebrow-dot"></span> ALAT PDF PRAKTIS</span>
+      <h1>Semua alat PDF.<br><span>Satu tempat.</span></h1>
+      <p>Urus dokumen PDF dengan lebih mudah. Gabungkan, pisahkan, kompres, dan konversi file dalam beberapa langkah.</p>
+      <a class="hero-button" href="#tools">Pilih alat PDF <span>↓</span></a>
+      <div class="hero-points"><span>✓ Mudah digunakan</span><span>✓ Tanpa instalasi aplikasi</span></div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-glow"></div>
+      <div class="paper paper-back"><span>PDF</span><i></i><i></i><i></i></div>
+      <div class="paper paper-front"><div class="pdf-symbol">PDF</div><b>Dokumen<br>lebih praktis.</b><span class="paper-line"></span><span class="paper-line short"></span></div>
+      <div class="art-bubble bubble-one">↔</div><div class="art-bubble bubble-two">✓</div>
+    </div>
+  </section>
+
+  <section class="tools-section" id="tools">
+    <div class="container">
+      <div class="section-heading">
+        <div><span class="eyebrow">PILIH KEBUTUHANMU</span><h2>Alat PDF yang kamu perlukan</h2><p>Pilih fitur, unggah dokumen, lalu unduh hasilnya.</p></div>
+        <label class="search-box"><span>⌕</span><input id="tool-search" type="search" placeholder="Cari alat PDF..." aria-label="Cari alat PDF"></label>
+      </div>
+      <div class="category-row" aria-label="Filter kategori">
+        <button class="category active" data-category="all">Semua alat</button>
+        <button class="category" data-category="organize">Atur PDF</button>
+        <button class="category" data-category="convert">Konversi PDF</button>
+        <button class="category" data-category="edit">Edit PDF</button>
+      </div>
+      <div class="tools-grid" id="tools-grid">
+        <button class="tool-card active" data-tool="merge" data-category="organize"><span class="tool-icon red">▤</span><span class="tool-copy"><b>Gabungkan PDF</b><small>Satukan beberapa file PDF.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="split" data-category="organize"><span class="tool-icon orange">✂</span><span class="tool-copy"><b>Pisahkan PDF</b><small>Ambil halaman yang diperlukan.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="compress" data-category="organize"><span class="tool-icon green">⇩</span><span class="tool-copy"><b>Kompres PDF</b><small>Coba kurangi ukuran dokumen.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="pdf-to-word" data-category="convert"><span class="tool-icon blue">W</span><span class="tool-copy"><b>PDF ke Word</b><small>Ubah PDF menjadi dokumen DOCX.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="word-to-pdf" data-category="convert"><span class="tool-icon blue">▧</span><span class="tool-copy"><b>Word ke PDF</b><small>Ubah dokumen Word menjadi PDF.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="jpg-to-pdf" data-category="convert"><span class="tool-icon violet">▧</span><span class="tool-copy"><b>JPG ke PDF</b><small>Jadikan gambar sebagai PDF.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="pdf-to-jpg" data-category="convert"><span class="tool-icon violet">▧</span><span class="tool-copy"><b>PDF ke JPG</b><small>Ubah halaman PDF menjadi gambar.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="rotate" data-category="edit"><span class="tool-icon orange">↻</span><span class="tool-copy"><b>Putar PDF</b><small>Putar halaman dokumen.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="page-numbers" data-category="edit"><span class="tool-icon red">№</span><span class="tool-copy"><b>Nomor halaman</b><small>Tambahkan nomor ke setiap halaman.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="remove-pages" data-category="edit"><span class="tool-icon orange">−</span><span class="tool-copy"><b>Hapus halaman</b><small>Hapus halaman yang tidak diperlukan.</small></span><span class="tool-arrow">→</span></button>
+        <button class="tool-card" data-tool="watermark" data-category="edit"><span class="tool-icon violet">T</span><span class="tool-copy"><b>Watermark PDF</b><small>Tambahkan tanda air berupa teks.</small></span><span class="tool-arrow">→</span></button>
+      </div>
+      <p id="no-tools" class="no-tools" hidden>Alat tidak ditemukan. Coba kata kunci lain.</p>
+    </div>
+  </section>
+
+  <section class="workspace-section container" id="workspace">
+    <div class="workspace-card">
+      <div class="workspace-heading"><div><span class="eyebrow">RUANG KERJA PDFKU</span><h2 id="tool-title">Gabungkan PDF</h2><p id="tool-desc">Pilih dua atau lebih file PDF untuk disatukan.</p></div><span class="private-label"><span>●</span> Pemrosesan file</span></div>
+      <form id="tool-form">
+        <div id="drop" class="drop-zone">
+          <div class="upload-icon">↑</div>
+          <strong>Tarik dan letakkan file di sini</strong>
+          <span>atau pilih file dari perangkat kamu</span>
+          <input id="files" type="file" multiple>
+          <label for="files" class="choose-button">Pilih file</label>
+          <div id="file-list" class="file-list">Belum ada file dipilih</div>
+        </div>
+        <div id="extra" class="extra"></div>
+        <button id="go" class="process-button" type="submit">Proses PDF <span>→</span></button>
+        <p class="upload-note">Batas unggah saat ini 100 MB per permintaan. Jangan unggah dokumen yang sangat rahasia ke layanan yang belum kamu percaya.</p>
+      </form>
+      <div id="status" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="how-section container" id="how">
+    <div class="section-heading centered"><div><span class="eyebrow">TIGA LANGKAH MUDAH</span><h2>Bagaimana PDFKu bekerja?</h2><p>Mulai mengolah dokumen tanpa proses yang rumit.</p></div></div>
+    <div class="steps"><article><span>01</span><b>Pilih alat</b><p>Tentukan fitur PDF yang sesuai kebutuhanmu.</p></article><article><span>02</span><b>Unggah dokumen</b><p>Pilih file dari perangkat atau tarik ke area unggah.</p></article><article><span>03</span><b>Unduh hasil</b><p>Proses dokumen dan simpan file hasilnya.</p></article></div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a class="brand" href="/"><span class="brand-mark">PDF</span><span>PDF<span class="brand-red">Ku</span></span></a><span>Alat PDF praktis untuk kebutuhan sehari-hari.</span><small>© <span id="year"></span> PDFKu</small></div></footer>
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>
